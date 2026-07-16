@@ -4,8 +4,6 @@ import serial
 import sys
 from time import sleep
 
-
-
 port = "/dev/ttyUSB0"
 dt = 10
 t0 = datetime.datetime(1970, 1, 1)                                                                                                                           
